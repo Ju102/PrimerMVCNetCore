@@ -1,0 +1,21 @@
+﻿@*
+    Comentarios en Razor
+*@
+
+@{
+    // Esto es código C#
+    string[] dias = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];
+}
+
+<h1 class="text-primary">Código HTML en Razor</h1>
+@for (int i = 0; i<7; i++)
+{
+    if (i %2 == 0)
+    {
+        <p style="color: green; font-weight: bold;">@dias[i]</p>
+    }
+    else
+    {
+        <p style="color: red;">@dias[i]</p>
+    }
+}

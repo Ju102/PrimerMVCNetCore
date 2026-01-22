@@ -1,0 +1,37 @@
+﻿<h1>Menú Información</h1>
+
+<ul>
+    <li>
+        <a asp-controller="Informacion" asp-action="ControladorVista">Controlador -> Vista</a><br />
+    </li>
+    <li>
+        <a asp-controller="Informacion" asp-action="ControladorVistaModel">Controlador -> VistaModel</a>
+    </li>
+    <li>
+        <!--a asp-controller="Informacion" asp-action="VistaControladorGet">Vista -> Controlador</a-->
+        @Html.ActionLink("Vista Controlador", "VistaControladorGet", "Informacion", new
+        {
+            saludo = "Klk manin", // si no se envia, en la vista destino el string se vuelve null. Puede o no dar error, dependiendo de la versión.
+            year = 2026 // si no se envía, en la vista destino el int se vuelve 0. Puede o no dar error, dependiendo de la versión.
+        })
+    </li>
+    <li>
+        <!--a asp-controller="Informacion" asp-action="VistaControladorGet">Vista -> Controlador</a-->
+        @Html.ActionLink("Vista Controlador sin mensaje", "VistaControladorGet", "Informacion", new
+        {
+            // saludo = "Klk manin",
+            year = 2026
+        })
+    </li>
+    <li>
+        <!--a asp-controller="Informacion" asp-action="VistaControladorGet">Vista -> Controlador</a-->
+        @Html.ActionLink("Vista Controlador sin año", "VistaControladorGet", "Informacion", new
+                {
+            saludo = "Klk manin",
+            // year = 2026
+                })
+    </li>
+    <li>
+        <a asp-controller="Informacion" asp-action="VistaControllerPost">Ir a Formulario</a>
+    </li>
+</ul>

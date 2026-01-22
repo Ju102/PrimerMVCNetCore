@@ -1,0 +1,13 @@
+﻿@model Persona
+
+<h1>Controlador --> View Model</h1>
+
+@if (Model != null) {
+    <h2>Datos personales</h2>
+    <p>Nombre: @Model.Nombre</p>
+    <p>Email: @Model.Email</p>
+    <p>Edad: @Model.Edad</p>
+} else
+{
+    <p>No hay Model</p>
+}
